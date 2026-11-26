@@ -1,0 +1,16 @@
+{
+  "name": "express-backend",
+  "version": "1.0.0",
+  "description": "მარტივი Express.js ბექენდი სამი GET მარშრუტით",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["express", "api"],
+  "author": "LeriNiazashvili",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
